@@ -1,0 +1,175 @@
+@import '../global/mixins.scss';
+@import '../global/extensions.scss';
+
+/*******************************
+    Variables
+********************************/
+:root {
+    --font-body: 'Metropolis', sans-serif;
+    --font-heading: 'Alumni Sans', sans-serif;
+
+    --body-xs: 8px;
+    --body-sm: 10px;
+    --body-md: 12px;
+    --body-lg: 14px;
+    --body-xl: 16px;
+
+    --space-xs: 5px;
+    --space-sm: 10px;
+    --space-md: 20px;
+    --space-lg: 40px;
+    --space-xl: 80px;
+
+    --transition-quick: all 0.1s ease-in-out;
+    --transition-standard: all 0.3s ease-in-out;
+    --transition-long: all 0.5s ease-in-out;
+    --transition-xlong: all 0.75s ease-in-out;
+
+    //Navigation
+    --size-menu-height: 30px;
+    --size-menu-width: 30px;
+    --size-alert-max-height: 80px;
+    --size-switcher-image: 40px;
+
+    @include mq-up(xs) {
+        --size-alert-max-height: 150px;
+    }
+
+    //Store
+    --size-store-image: 24px;
+}
+
+body {
+    &.lgFont {
+        --body-xs: 10px;
+        --body-sm: 12px;
+        --body-md: 14px;
+        --body-lg: 16px;
+        --body-xl: 18px;
+    }
+    &.xlFont {
+        --body-xs: 12px;
+        --body-sm: 14px;
+        --body-md: 16px;
+        --body-lg: 18px;
+        --body-xl: 20px;
+    }
+    @media (prefers-color-scheme: dark) {
+        &:not(.dark):not(.light) {
+            --bg-primary: rgba(24, 24, 24, 1);
+            --bg-secondary: rgba(37, 37, 37, 1);
+            --bg-tertiary: rgba(53, 51, 51, 1);
+        
+            --text-primary: rgb(185, 185, 185);
+            --text-secondary: rgb(245, 245, 245);
+        
+            --border-primary: 1px solid rgba(231, 231, 231, 0.15);
+            --border-primary-color: rgba(231, 231, 231, 0.15);
+            --border-primary-solid: 1px solid rgb(68, 68, 68);
+            --border-secondary: 1px solid rgba(148, 148, 148, 0.15);
+            --border-secondary-color: rgba(148, 148, 148, 0.15);
+            --border-secondary-solid: 1px solid rgb(53, 53, 53);
+        }
+    }
+    @media (prefers-color-scheme: light) {
+        &:not(.dark):not(.light) {
+            --bg-primary: rgb(205, 205, 205);
+            --bg-secondary: rgb(225, 225, 225, 1);
+            --bg-tertiary: rgba(235, 235, 235, 1);
+        
+            --text-primary: rgb(101, 101, 101);
+            --text-secondary: rgb(58, 58, 58);
+        
+            --border-primary: 1px solid rgba(98, 98, 98, 0.5);
+            --border-primary-color: rgba(98, 98, 98, 0.5);
+            --border-primary-solid: 1px solid rgb(162, 162, 162);
+            --border-secondary: 1px solid rgba(71, 71, 71, 0.15);
+            --border-secondary-color: rgba(71, 71, 71, 0.15);
+            --border-secondary-solid: 1px solid rgb(203, 203, 203);
+        }
+    }
+    &.dark {
+        --bg-primary: rgba(24, 24, 24, 1);
+        --bg-secondary: rgba(37, 37, 37, 1);
+        --bg-tertiary: rgba(53, 51, 51, 1);
+    
+        --text-primary: rgb(185, 185, 185);
+        --text-secondary: rgb(245, 245, 245);
+    
+        --border-primary: 1px solid rgba(231, 231, 231, 0.15);
+        --border-primary-color: rgba(231, 231, 231, 0.15);
+        --border-primary-solid: 1px solid rgb(68, 68, 68);
+        --border-secondary: 1px solid rgba(148, 148, 148, 0.15);
+        --border-secondary-color: rgba(148, 148, 148, 0.15);
+        --border-secondary-solid: 1px solid rgb(53, 53, 53);
+    }
+    &.light {
+        --bg-primary: rgb(205, 205, 205);
+        --bg-secondary: rgb(225, 225, 225, 1);
+        --bg-tertiary: rgba(235, 235, 235, 1);
+    
+        --text-primary: rgb(101, 101, 101);
+        --text-secondary: rgb(58, 58, 58);
+    
+        --border-primary: 1px solid rgba(98, 98, 98, 0.5);
+        --border-primary-color: rgba(98, 98, 98, 0.5);
+        --border-primary-solid: 1px solid rgb(162, 162, 162);
+        --border-secondary: 1px solid rgba(71, 71, 71, 0.15);
+        --border-secondary-color: rgba(71, 71, 71, 0.15);
+        --border-secondary-solid: 1px solid rgb(203, 203, 203);
+    }
+
+    //Set up
+    &[class*="g-"],
+    [class*="g-"],
+    &[class*="mgroup-"],
+    [class*="mgroup-"],
+    &:has(.profile[class*="g-"]) {
+        --accent: rgb(var(--rgb));
+        
+        --bg-accent: var(--accent);
+        
+        --text-accent: var(--accent);
+        --text-on-accent: rgb(225, 225, 225);
+        
+        --border-accent: 1px solid var(--accent);
+    }
+
+    //Deleted/Banned/Validating
+    &.g-0,
+    .g-0,
+    &.g-1,
+    .g-1,
+    &.mgroup-1,
+    .mgroup-1,
+    &.g-5,
+    .g-5,
+    &.mgroup-5,
+    .mgroup-5 {
+        --rgb: 105, 105, 105;
+    }
+
+    //Guests
+    &.g-2,
+    .g-2,
+    &.mgroup-2,
+    .mgroup-2 {
+        --rgb: 133, 171, 146;
+    }
+
+    //Unsorted
+    &.g-3,
+    .g-3,
+    &.mgroup-3,
+    .mgroup-3 {
+        --rgb: 192, 142, 142;
+    }
+
+    //Staff
+    &.g-4,
+    .g-4,
+    &.mgroup-4,
+    .mgroup-4 {
+        --rgb: 2, 60, 133;
+    }
+}
