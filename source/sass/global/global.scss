@@ -8,7 +8,7 @@ body {
     background: var(--bg-primary);
     color: var(--text-primary);
     @include text(body);
-    padding: calc(var(--size-menu-height) + var(--space-lg)) var(--space-lg) var(--space-lg)  calc(var(--size-menu-width) + var(--space-lg));
+    padding-bottom: 20px;
 }
 
 .scroll {
@@ -158,4 +158,8 @@ tag-labels {
         cursor: pointer;
         margin: 0 auto;
     }
+}
+
+#delcookiesrow {
+    display: none;
 }

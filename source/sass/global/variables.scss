@@ -92,6 +92,8 @@ body {
     [class*="mgroup-"],
     &:has(.profile[class*="g-"]) {
         --accent: rgb(var(--rgb));
+        --accent-60: rgba(var(--rgb), 0.6);
+        --accent-30: rgba(var(--rgb), 0.3);
         
         --bg-accent: var(--accent);
         
@@ -136,6 +138,6 @@ body {
     .g-4,
     &.mgroup-4,
     .mgroup-4 {
-        --rgb: 2, 60, 133;
+        --rgb: 65, 128, 133;
     }
 }

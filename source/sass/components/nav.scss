@@ -26,6 +26,13 @@
             display: flex;
             flex-wrap: wrap;
             max-width: calc(100% - var(--size-menu));
+
+            a {
+                text-transform: uppercase;
+                font-family: "M PLUS Rounded 1c", sans-serif;
+                font-weight: 600;
+                font-size: 14px;
+            }
         }
     }
     &--left {
