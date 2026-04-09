@@ -1,0 +1,103 @@
+/*******************************
+    Extensions
+********************************/
+/*******************************
+    Header
+********************************/
+#homesick-header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 300px; }
+  #homesick-header img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    filter: grayscale(70%); }
+  #homesick-header #header-overlay {
+    top: 100px;
+    margin-left: 20px;
+    position: absolute;
+    z-index: 9;
+    border: 2px solid var(--border-primary-color);
+    width: 80%;
+    height: 500px;
+    display: flex; }
+    #homesick-header #header-overlay #header-title {
+      display: block;
+      padding: 330px 50px 30px 50px; }
+      #homesick-header #header-overlay #header-title h1 {
+        align-self: flex-end;
+        text-transform: uppercase;
+        font-family: "Golos Text", sans-serif;
+        font-weight: 700;
+        font-size: 80px;
+        margin-top: 30px; }
+      #homesick-header #header-overlay #header-title h2 {
+        background: var(--accent);
+        color: var(--text-on-accent);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        max-width: fit-content;
+        border-radius: 8px;
+        padding: 2px 5px 2px 5px;
+        font-family: "M PLUS Rounded 1c", sans-serif;
+        font-weight: 300;
+        font-size: 14px; }
+    #homesick-header #header-overlay #header-info {
+      display: block;
+      padding: 30px;
+      width: fill-available;
+      max-width: 400px;
+      position: absolute;
+      right: 10px; }
+      #homesick-header #header-overlay #header-info .header-info-links {
+        width: 100%;
+        background: var(--bg-secondary);
+        padding: 2px;
+        margin: 10px;
+        display: block;
+        text-align: center; }
+        #homesick-header #header-overlay #header-info .header-info-links .header-info-link {
+          background: var(--bg-tertiary);
+          padding: 10px 20px 10px 20px;
+          width: fill-available;
+          margin: 5px;
+          font-family: "M PLUS Rounded 1c", sans-serif;
+          font-size: 14px;
+          text-transform: uppercase;
+          transition-duration: 0.3s;
+          color: var(--text-primary);
+          border: 1px solid var(--border-primary-color); }
+        #homesick-header #header-overlay #header-info .header-info-links .header-info-link:hover {
+          letter-spacing: 3px;
+          transition-duration: 0.5s;
+          background: var(--bg-quaternary); }
+        #homesick-header #header-overlay #header-info .header-info-links img {
+          width: 60px;
+          height: 60px;
+          margin: 10px;
+          border-radius: 10px;
+          object-fit: cover; }
+      #homesick-header #header-overlay #header-info .header-info-staff {
+        width: 100%;
+        padding: 10px;
+        margin: 10px;
+        display: flex;
+        justify-content: center;
+        gap: 8px; }
+        #homesick-header #header-overlay #header-info .header-info-staff a {
+          width: 70px;
+          height: 70px;
+          padding: 0;
+          border: 1px solid var(--border-primary-color);
+          border-radius: 20px; }
+          #homesick-header #header-overlay #header-info .header-info-staff a img {
+            width: 80px;
+            height: auto;
+            object-fit: cover;
+            border-radius: 20px;
+            transition-duration: 0.3s; }
+          #homesick-header #header-overlay #header-info .header-info-staff a img:hover {
+            filter: grayscale(0) !important;
+            transition-duration: 0.5s; }
